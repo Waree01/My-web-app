@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>สั่งทาโกะยากิ</title></head>
+<body>
+  <h1>สั่งทาโกะยากิ</h1>
+
+  <form action="AddOrderServlet" method="post" accept-charset="UTF-8">
+    <fieldset>
+      <legend>ข้อมูลลูกค้า</legend>
+      <label>ชื่อ: <input type="text" name="customer_name" required></label><br>
+      <label>เบอร์โทร: <input type="tel" name="phone" pattern="[0-9+\- ]{6,}" placeholder="08x-xxx-xxxx"></label><br>
+      <label>ที่อยู่ (ถ้ามีส่ง): <textarea name="address" rows="3"></textarea></label><br>
+      <label>เวลารับของ: <input type="time" name="pickup_time"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>เลือกไส้</legend>
+      <label><input type="checkbox" name="fillings" value="ปลาหมึก"> ปลาหมึก</label>
+      <label><input type="checkbox" name="fillings" value="ชีส"> ชีส</label>
+      <label><input type="checkbox" name="fillings" value="แฮม"> แฮม</label>
+      <label><input type="checkbox" name="fillings" value="ปูอัด"> ปูอัด</label>
+      <label><input type="checkbox" name="fillings" value="สาหร่าย"> สาหร่าย</label>
+      <label><input type="checkbox" name="fillings" value="ไส้กรอก"> ไส้กรอก</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>เลือกซอส</legend>
+      <label><input type="checkbox" name="sauces" value="มายองเนส"> มายองเนส</label>
+      <label><input type="checkbox" name="sauces" value="โอคอโนมิ"> โอคอโนมิ</label>
+      <label><input type="checkbox" name="sauces" value="เทอริยากิ"> เทอริยากิ</label>
+      <label><input type="checkbox" name="sauces" value="น้ำสลัด"> น้ำสลัด</label>
+    </fieldset>
+
+    <label>จำนวนชิ้น:
+      <input type="number" name="qty" min="1" step="1" value="1" required>
+    </label>
+
+    <button type="submit">เพิ่มเข้าตะกร้า</button>
+  </form>
+
+  <p><a href="listOrders">ดูคำสั่งซื้อทั้งหมด</a></p>
+</body>
+</html>
